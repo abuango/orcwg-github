@@ -27,7 +27,6 @@ The ORC WG main focus today is on supporting the open source community in develo
 
 ## Events we are attending
 <!-- START_EVENTS -->
-- 9 December 2026 - 10 December 2026 - [OSXP 2026](https://www.opensource-experience.com/)
 - 28 January 2027 - [Code & Compliance | FOSDEM Edition 2027](https://codeandcompliance.orcwg.org/code-compliance-fosdem-edition-2027/)
 - 30 January 2027 - 31 January 2027 - [FOSDEM '27](https://fosdem.org/2027/)
 - 23 March 2027 - 25 March 2027 - [The EU Cyber Acts Conference](https://eucyberact.org/)
